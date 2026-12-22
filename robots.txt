@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# После деплоя замените домен на ваш реальный URL:
+# Sitemap: https://your-domain.ru/sitemap.xml
